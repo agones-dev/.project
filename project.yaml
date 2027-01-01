@@ -24,6 +24,8 @@ maturity_log:
 
 repositories:
   - "https://github.com/agones-dev/agones"
+  - "https://github.com/agones-dev/community"
+  - "https://github.com/agones-dev/headlamp-plugin"
 
 website: "https://agones.dev/site/"
 
